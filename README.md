@@ -91,3 +91,7 @@ Agrega o elimina imágenes (`.png`, `.jpg`, `.jpeg`, `.webp`) dentro de:
 Cada nueva ventana o pestaña de Kitty elegirá una imagen al azar.
 
 > **Nota:** normalmente esta carpeta es un enlace al repositorio, así que las imágenes que agregues o elimines aparecerán como cambios en `git status`.
+
+## Créditos
+
+* La configuración de Fastfetch está basada en parte en [`config.jsonc`](https://raw.githubusercontent.com/harilvfs/fastfetch/refs/heads/old-days/fastfetch/config.jsonc) de [harilvfs/fastfetch](https://github.com/harilvfs/fastfetch) (rama `old-days`).
