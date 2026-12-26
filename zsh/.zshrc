@@ -19,3 +19,4 @@ if (( COLUMNS >= 95 && ${#logos} > 0 )); then
 else
   fastfetch --logo none
 fi
+export PATH="$HOME/.local/bin:$PATH"
