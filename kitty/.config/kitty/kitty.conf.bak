@@ -1,0 +1,10 @@
+shell /usr/bin/zsh
+
+
+
+# BEGIN_KITTY_THEME
+# Selenized Black
+include current-theme.conf
+background #181818
+
+# END_KITTY_THEME
